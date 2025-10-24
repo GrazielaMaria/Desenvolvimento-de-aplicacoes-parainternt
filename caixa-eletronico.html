@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+        ola,bem vindo
+    </h1>
+    <button>
+        sacar
+    </button>
+    <button>depositar  
+    </button>
+    <button>consultar
+
+    </button>
+    <div id="content">
+     <input type="number"><button>confrimar</button>
+
+    </div>
+    <script>
+        let saldo =0
+        let content = document.querySelector("#content")
+        function consultar(){
+            content.innerHTML = "<p>seu saldo e: + saldo </p>"
+        }
+        function confrimar(num){
+            if(num == 1){
+                saldo += valor   
+            }else if(num == 2){
+                if(saldo < valor>)   
+                alert("saldo insurfuncuient")
+                 return
+            }else{
+                alert("nao enterdir")
+            }
+        }
+    </script>
+</body>
+</html>
